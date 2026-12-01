@@ -1,0 +1,20 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build and Run C++",
+            "type": "shell",
+            "command": "cmd",
+            "args": [
+                "/c",
+                "g++ ${workspaceFolder}\\day_1.cpp -o ${workspaceFolder}\\day_1 && ${workspaceFolder}\\day_1"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [],
+            "detail": "Task to build and run C++ program automatically."
+        }
+    ]
+}
